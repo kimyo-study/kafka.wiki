@@ -10,7 +10,11 @@ docker-compose에 volumes를 통해 마운트
 ![image](https://user-images.githubusercontent.com/41179265/194802939-094ef448-0777-47b2-8a5a-035864784adb.png)
 
 
+토픽 목록 확인하기
 ```diff
-+ 플러스
-- 마이넛그
+Kafka v2.2+:
++ kafka-topics.sh --bootstrap-server localhost:9092 --list
+Kafka v2.1 or less:
+- kafka-topics.sh --zookeeper localhost:2181 --list
 ```
+출처 : https://www.conduktor.io/kafka/kafka-topics-cli-tutorial
