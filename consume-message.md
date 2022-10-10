@@ -5,5 +5,6 @@ Message Listener
 @KafkaListner
 
 Payload Validator
+- json 형태의 payloa 메시지를 validation check
 
 Retrying Deliveries
