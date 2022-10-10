@@ -1,4 +1,6 @@
 # bitnami kafka
+ spring 2.7.4 -> 2.5.5 kafka template
+
 https://hub.docker.com/r/bitnami/kafka
 
 ### docker 관리자 모드 접속
