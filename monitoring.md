@@ -23,7 +23,7 @@ management:
       exposure:
         include: "*"
 ```
-![image](https://user-images.githubusercontent.com/41179265/194983198-64e68d7e-8a23-4f28-8876-87832343bae6.png)  
+![image](https://user-images.githubusercontent.com/41179265/194984562-45bf800e-84d2-487d-ad8f-11a25cac2262.png)  
 ![image](https://user-images.githubusercontent.com/41179265/194984518-9a0576f9-9cd2-4383-b208-0ecbc7f796bc.png)  
 사용 -> `{host}/actuator/metrics/kafka.consumer.fetch.manager.fetch.size.avg`
 
