@@ -55,4 +55,8 @@ dependencies {
 }
 ```
 
+docker-image : `bitnami/prometheus`  
+
+
+
 ### grafana
