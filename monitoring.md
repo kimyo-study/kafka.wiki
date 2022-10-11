@@ -30,6 +30,8 @@ management:
 
 ### prometheus
 https://mvnrepository.com/artifact/io.micrometer/micrometer-registry-prometheus
+
+[application.yml]  
 ```yml
 management:
   endpoints:
@@ -37,8 +39,21 @@ management:
       exposure:
         include: "metrics, prometheus"
 ```
-스프링 2.5.5 -> 2.7.4  
-프로메테우스 1.9.4  
-![image](https://user-images.githubusercontent.com/41179265/194984129-97844d73-4b83-4edf-b06e-922670cc2890.png)  
+
+[build.gradle]  
+```diff
+plugins {
+-    id 'org.springframework.boot' version '2.5.5'
++    id 'org.springframework.boot' version '2.7.4'
+    id 'io.spring.dependency-management' version '1.0.14.RELEASE'
+    id 'java'
+}
+...
+
+dependencies {
++    implementation 'io.micrometer:micrometer-registry-prometheus:1.9.4'
+...
+}
+```
 
 ### grafana
