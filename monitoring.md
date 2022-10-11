@@ -18,7 +18,7 @@
 ### metric with spring actuator
 ![image](https://user-images.githubusercontent.com/41179265/194983198-64e68d7e-8a23-4f28-8876-87832343bae6.png)
 
-![image](https://user-images.githubusercontent.com/41179265/194983175-f5e4eb3d-1faf-457c-97dd-a0f013bd235e.png)
+![image](https://user-images.githubusercontent.com/41179265/194983175-f5e4eb3d-1faf-457c-97dd-a0f013bd235e.png)  
 사용 -> `{host}/actuator/metrics/kafka.consumer.fetch.manager.fetch.size.avg`
 
 ### prometheus
