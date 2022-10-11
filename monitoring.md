@@ -37,5 +37,10 @@ management:
       exposure:
         include: "metrics, prometheus"
 ```
+![image](https://user-images.githubusercontent.com/41179265/194984095-39be5e5f-1b76-487a-b2c3-70e00c19fe69.png)
+스프링 2.5.5 -> 2.7.4
+프로메테우스 1.9.4
+![image](https://user-images.githubusercontent.com/41179265/194984129-97844d73-4b83-4edf-b06e-922670cc2890.png)
+
 
 ### grafana
