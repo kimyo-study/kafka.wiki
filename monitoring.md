@@ -22,5 +22,7 @@
 사용 -> `{host}/actuator/metrics/kafka.consumer.fetch.manager.fetch.size.avg`
 
 ### prometheus
+https://mvnrepository.com/artifact/io.micrometer/micrometer-registry-prometheus
+
 
 ### grafana
