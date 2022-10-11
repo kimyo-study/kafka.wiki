@@ -30,6 +30,12 @@ management:
 
 ### prometheus
 https://mvnrepository.com/artifact/io.micrometer/micrometer-registry-prometheus
-
+```yml
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "metrics, prometheus"
+```
 
 ### grafana
